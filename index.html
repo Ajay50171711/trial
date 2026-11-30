@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<link rel="stylesheet" href="style.css">
+<h2>Add / Edit Contact</h2>
+<form id="contact-form">
+<input type="hidden" id="contact-id" />
+<div class="row">
+<label>Name</label>
+<input id="name" type="text" placeholder="Full name" required />
+</div>
+<div class="row">
+<label>Email</label>
+<input id="email" type="email" placeholder="name@example.com" required />
+</div>
+<div class="row">
+<label>Phone</label>
+<input id="phone" type="text" placeholder="+1 555 0123" />
+</div>
+<div class="actions">
+<button type="submit" id="save-btn">Save</button>
+<button type="button" id="reset-btn" class="secondary">Reset</button>
+</div>
+</form>
+</section>
+
+
+<section class="card">
+<div class="list-header">
+<h2>All Contacts</h2>
+<input id="search" type="search" placeholder="Search name/email/phone" />
+</div>
+<div id="alert" class="alert" hidden></div>
+<table id="contacts-table">
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Created</th>
+<th>Actions</th>
+</tr>
+</thead>
+<tbody id="tbody"></tbody>
+</table>
+</section>
+
+
+<footer>
+<small>Built with ❤️ using HTML/CSS/JS + PHP (PDO)</small>
+</footer>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
